@@ -17,6 +17,7 @@
 **Prompt 2:**
 
 > Improve the circuit editor with a welcome dialog that explains how to use VoltLab. When I add a component that needs a value, open a configuration dialog so I can enter its value before placing it. Include clear Cancel and Place Component actions, validate the entered value, and keep the existing circuit editor and solver working.
+
 > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -25,6 +26,7 @@
 **Prompt 3:**
 
 > Make the schematic workspace easier to navigate. Add zoom-in, zoom-out, and Fit controls, support mouse-wheel zooming and panning the canvas, and show the current zoom percentage. Also let me shorten or lengthen a selected component using grid steps without breaking its connections.
+
 > **Did it work?**
 > **Ans: Yes it worked but it changed the direction of current to electron flow rather than conventional current**
 
@@ -34,6 +36,7 @@
 **Prompt 4:**
 
 > Add an Undo button and Ctrl/Cmd+Z support so I can reverse recent circuit-editing actions. Also add a Current Flow toggle that animates conventional current through the solved circuit in the correct direction. Only show the animation after a successful simulation, and explain that wire-segment current distribution is not calculated separately.
+
 > > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -42,6 +45,7 @@
 **Prompt 5:**
 
 > Improve the Wire tool so connections are made deliberately and accurately. Highlight selectable component terminals and wire endpoints, let me choose the exact start and end terminals, and do not automatically connect crossings or nearby nodes. Support diagonal connections by routing them through an appropriate grid bend when needed. Make it clear how to finish or cancel wire placement.
+
 > > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -50,6 +54,7 @@
 **Prompt 6:**
 
 > Fix the current-direction calculations and animation. Make the signed current reference direction consistent for resistors and voltage sources, reverse the displayed direction when the calculated current is negative, and ensure the animated particles and arrowheads always travel in the actual conventional-current direction.
+
 > > **Did it work?**
 > **Ans: Yes it worked and direction of current now refers to conventional current**
 
@@ -58,6 +63,7 @@
 **Prompt 7:**
 
 > Upgrade the current-flow visualization with bright, colored animated beams on each component branch. Make beam speed and size reflect current magnitude, show clear direction arrows, and highlight junctions where current splits. Add an optional sound effect that plays only when an animated current beam reaches a junction and divides into multiple outgoing branches. Include a toggle to turn the split sound on or off, and keep the animation and sound controls independent.
+
 > > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -66,6 +72,7 @@
 **Prompt 8:**
 
 > add option to rotate components by 45 degree when right clicked and also remove the capacitor inductor and ac supply and add current source
+
 > > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -74,6 +81,7 @@
 **Prompt 9**
 
 > also modift it to show voltage across each component and power aswell
+
 > > **Did it work?**
 > **Ans: Yes it worked**
 
@@ -82,6 +90,7 @@
 **Prompt 10**
 
 A new part cannot start on the end of another part. The click selects the other part instead. Please allow a new part to start on the end of another part. fix this error for this code and also add the ac supply and inductors capacitors and make the current beams a bit more professional without changing anything else in the circuit
+
 > > **Did it work?**
 > **Ans: Yes it worked but the ac supply was not functional**
 > >
@@ -95,5 +104,3 @@ Remove conductors and inductors and ac supply and keep everything same
 > > **Did it work?**
 > **Ans: Yes it worked
 
-> > 
-- Prompts 2–7 are inferred from the successive uploaded HTML versions. They summarize visible feature additions and code changes, and should be treated as reconstructed descriptions rather than exact historical wording.
