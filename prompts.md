@@ -80,7 +80,7 @@
 
 **Prompt 9**
 
-> also modift it to show voltage across each component and power aswell
+> also modify it to show voltage across each component and power aswell
 
 > > **Did it work?**
 > **Ans: Yes it worked**
@@ -121,3 +121,30 @@ Improve the selection command ie make sure that when i select a component and pl
 
 > > **Did it work?**
 > **Ans: Yes it worked
+
+### 14.  Making the components draggable
+
+**Prompt 14**
+
+Make the components when i select them draggable and place them wherever i wish to place it
+
+> > **Did it work?**
+> **Ans: No it did not work and it crashed due to an infinite loop that caused the web page to crash 
+
+### 15. Making the components draggable without crashing
+
+**Prompt 15**
+
+Make the components when i select them draggable and place them wherever i wish to place it
+
+> > **Did it work?**
+> **Ans: Yes it worked**
+> 
+### 16. Adjusting components values in select mode
+
+**Prompt 16**
+
+Modify this code i have to rotate the component to adjust its value dont do this instead when i press the component it should allow me to alter the value also make the selection of components one after the other smooth and dont mix it up
+
+> > **Did it work?**
+> **Ans: Yes it worked**
