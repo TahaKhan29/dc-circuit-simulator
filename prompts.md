@@ -104,3 +104,20 @@ Remove conductors and inductors and ac supply and keep everything same
 > > **Did it work?**
 > **Ans: Yes it worked
 
+### 12. Correcting the animation
+
+**Prompt 12**
+
+Make sure that at every node where current gets divided it produces a beep and shows the same animation like it shows on that one node
+
+> > **Did it work?**
+> **Ans: Yes it worked
+> 
+### 13.  Improving the selection command
+
+**Prompt 13**
+
+Improve the selection command ie make sure that when i select a component and place it the next time i have to use the same component it does not interfere with the previous selected node
+
+> > **Did it work?**
+> **Ans: Yes it worked
