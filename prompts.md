@@ -148,3 +148,22 @@ Modify this code i have to rotate the component to adjust its value dont do this
 
 > > **Did it work?**
 > **Ans: Yes it worked**
+
+### 17. Adding a save and load button along with a switch
+
+**Prompt 17**
+
+Modify it to add a switch and a functional save button thats saves it in .json format and a load button that loads the the ciruit from library 
+
+> > **Did it work?**
+> **Ans: Yes it worked**
+> 
+
+### 18. Improving the interface and adding a suitable sound for the current flow
+
+**Prompt 18**
+
+Put the switch in the main component bar with the DC supply and other components instead of a demo switch. Use current beams instead of dots, make the split sound more realistic for circuits/current, and keep this as the Load example. Also make the sound softer 
+
+> > **Did it work?**
+> **Ans: Yes it worked**
